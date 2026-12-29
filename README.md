@@ -10,7 +10,7 @@ I’m an ML engineer and full-stack developer focused on the intersection of int
 ## 🔎 At a Glance
 
 - Building a multi-product SaaS ecosystem under **SnapSolve**
-- Building **SideBy**, **Orizonte**, and **Rallia**, alongside open-source developer tools **Attest** and **Stackfold**
+- Building **SideBy**, **Orizonte**, and **Rallia**, alongside open-source developer tools **Attest**, **Stackfold**, and **SnapTest**
 - Working across ML, backend systems, and polished front-end experiences
 - Open to collaborations in AI, SaaS, fintech, event-tech, and e-commerce
 
@@ -29,6 +29,12 @@ Compare Android APK/AAB builds, catch mismatches in privacy declarations and rev
 Map your JavaScript and TypeScript codebase, trace dependencies, and see what a code change could affect. Explore architecture, API flows, database relations, and package dependencies with links back to source.
 
 **Status:** Early alpha. Start with the source installation guide; the published macOS download is older than the current source and unsigned.
+
+### [SnapTest](https://github.com/AminSS99/SnapTest) — Verify AI-built apps before you ship
+
+Run local-first browser and WCAG verification, breaking-point load and chaos testing, infrastructure X-Ray telemetry and privacy auditing, and deterministic fuzzing. Includes a stdio MCP server and a 3D Studio, built in parallel to **Attest** and **Stackfold**.
+
+**Status:** Developer preview (local source install; packages and signed installers coming later).
 
 ---
 
